@@ -8,9 +8,9 @@ Single-file publishing can be used with both framework-dependent and self-contai
 
 # Running the example
 
-This directory contains an example of integrating SmartAssembly into a .NET 10 single-file executable build:
+This directory contains an example of integrating SmartAssembly into a .NET 10 and .NET 11.0 single-file executable build:
 
-- simplified-example - .NET 10 console application protected by SmartAssembly and published as a single-file executable.
+- simplified-example - A .NET 10 or .NET 11 console application protected by SmartAssembly and published as a single-file executable.
 
 Execute the `publish-and-run.bat` file from the example above to build, protect, publish, and run the application protected by SmartAssembly.
 
