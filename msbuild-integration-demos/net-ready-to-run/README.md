@@ -8,10 +8,10 @@ ReadyToRun is available when publishing a self-contained application for a speci
 
 # Running the example
 
-This directory contains examples of integrating SmartAssembly into a .NET 10.0 ReadyToRun build:
+This directory contains examples of integrating SmartAssembly into a .NET 10.0 and .NET 11.0 ReadyToRun build:
 
-- [simplified-example](simplified-example) - .NET 10.0 console application protected by SmartAssembly and n.
-- executable-with-library - .NET 10.0 console application with a reference to a .NET library, both protected by SmartAssembly and published as ReadyToRun.
+- [simplified-example](simplified-example) - A .NET 10.0 or .NET 11.0 console application protected by SmartAssembly and published as ReadyToRun.
+- executable-with-library - A .NET 10.0 or .NET 11.0 console application with a reference to a .NET library, both protected by SmartAssembly and published as ReadyToRun.
 
 Execute the `publish-and-run.bat` file from either example to build, protect, publish, and run the application using SmartAssembly and ReadyToRun compilation.
 
